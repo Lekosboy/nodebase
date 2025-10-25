@@ -4,11 +4,7 @@ import { requiredUnauth } from "@/lib/auth.utils";
 const Page = async () => {
   await requiredUnauth();
 
-  return (
-    <div>
-      <LoginForm />
-    </div>
-  );
+  return <LoginForm />;
 };
 
 export default Page;
