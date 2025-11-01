@@ -1,0 +1,29 @@
+ERROR [portable_pty::win::psuedocon] CreateProcessW `"\"C:\\Program Files (x86)\\node.js\\npm\" run inngest:dev\0"` in cwd `Some("C:\\Users\\Pires Family\\Desktop\\nodebase\0")` failed: %1 não é uma aplicação de Win32 válida. (os error 193)
+ERROR [portable_pty::win::psuedocon] CreateProcessW `"\"C:\\Program Files (x86)\\node.js\\npm\" run dev\0"` in cwd `Some("C:\\Users\\Pires Family\\Desktop\\nodebase\0")` failed: %1 não é uma aplicação de Win32 válida. (os error 193)
+WARN [mprocs::app] Ignore input event: FocusLost
+WARN [mprocs::app] Ignore input event: FocusGained
+WARN [mprocs::app] Ignore input event: FocusLost
+WARN [mprocs::app] Ignore input event: FocusGained
+WARN [mprocs::app] Ignore input event: FocusLost
+ERROR [portable_pty::win::psuedocon] CreateProcessW `"\"C:\\Program Files (x86)\\node.js\\npm\" run inngest:dev\0"` in cwd `Some("C:\\Users\\Pires Family\\Desktop\\nodebase\0")` failed: %1 não é uma aplicação de Win32 válida. (os error 193)
+ERROR [portable_pty::win::psuedocon] CreateProcessW `"\"C:\\Program Files (x86)\\node.js\\npm\" run dev\0"` in cwd `Some("C:\\Users\\Pires Family\\Desktop\\nodebase\0")` failed: %1 não é uma aplicação de Win32 válida. (os error 193)
+WARN [mprocs::app] Ignore input event: FocusLost
+WARN [mprocs::app] Ignore input event: FocusGained
+WARN [mprocs::app] Ignore input event: FocusLost
+WARN [mprocs::app] Ignore input event: FocusGained
+WARN [mprocs::app] Ignore input event: FocusLost
+WARN [mprocs::app] Ignore input event: FocusLost
+WARN [mprocs::app] Ignore input event: FocusGained
+WARN [mprocs::app] Ignore input event: FocusLost
+WARN [mprocs::app] Ignore input event: FocusGained
+WARN [mprocs::app] Ignore input event: FocusLost
+WARN [mprocs::app] Ignore input event: FocusGained
+WARN [mprocs::app] Ignore input event: FocusLost
+WARN [mprocs::app] Ignore input event: FocusGained
+WARN [mprocs::app] Ignore input event: FocusLost
+WARN [mprocs::app] Ignore input event: FocusGained
+WARN [mprocs::app] Ignore input event: FocusLost
+WARN [mprocs::app] Ignore input event: FocusGained
+WARN [mprocs::app] Ignore input event: FocusLost
+WARN [mprocs::app] Ignore input event: FocusGained
+WARN [mprocs::app] Ignore input event: FocusLost
